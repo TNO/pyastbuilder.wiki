@@ -104,4 +104,4 @@ parsertools version 0.2.6, build 2676
 The first line identifies the version and build of the tool. The rest of the output presents the parsed AST. Indeed, dumping an AST results in a rather verbose tree, but you will find it very useful as reference when building your particular code. 
 
 # Documentation
-Refer to [our documentation principle](https://github.com/TNO/pyastbuilder/edit/master/README.md)
+Refer to [our documentation principle](README.md)
